@@ -1,4 +1,4 @@
-# Frico Crust Grilled Cheese
+# Lace Crust, Lava Center
 
 One-line recipe for the perfect grilled cheese sandwich.
 
